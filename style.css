@@ -1,0 +1,219 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+
+    background-image:
+        linear-gradient(
+            rgba(5, 10, 45, 0.88),
+            rgba(5, 10, 45, 0.92)
+        ),
+        url("imagens/fundo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    background-color: rgba(0, 20, 100, 0.95);
+    padding: 25px;
+    text-align: center;
+
+    border-bottom: 4px solid #f5c400;
+}
+
+header h1 {
+    color: #f5c400;
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+
+/* MENU DE NAVEGAÇÃO */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5c400;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+
+/* SEÇÕES */
+
+section {
+    background-color: rgba(10, 35, 110, 0.90);
+
+    padding: 30px;
+    margin-bottom: 30px;
+
+    border-radius: 12px;
+    border-left: 5px solid #f5c400;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+section h2 {
+    color: #f5c400;
+    margin-bottom: 18px;
+    font-size: 26px;
+}
+
+section p {
+    color: #e0eaff;
+    line-height: 1.7;
+}
+
+
+/* ÁREA DO TRAILER */
+
+.video-container {
+    position: relative;
+
+    background-color: #050b29;
+    border: 3px solid #d5ad00;
+
+    border-radius: 12px;
+
+    min-height: 350px;
+    margin-top: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.video-container p {
+    color: #f5c400;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* DESENHO DO SONIC */
+
+.sonic-decor {
+    position: absolute;
+
+    width: 230px;
+    height: auto;
+
+    right: 0;
+    bottom: 0;
+
+    z-index: 2;
+
+    pointer-events: none;
+}
+
+
+/* GALERIA */
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+}
+
+.imagem {
+    background-color: #102d80;
+
+    border: 2px solid #e0b500;
+    border-radius: 10px;
+
+    width: 200px;
+    height: 140px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+.imagem:hover {
+    transform: scale(1.05);
+    border-color: #ff4545;
+}
+
+
+/* RODAPÉ */
+
+footer {
+    background-color: rgba(0, 15, 75, 0.97);
+
+    text-align: center;
+    padding: 25px;
+
+    border-top: 3px solid #f5c400;
+
+    color: #b9ceff;
+}
+
+footer p {
+    margin: 8px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .video-container {
+        min-height: 280px;
+    }
+
+    .sonic-decor {
+        width: 130px;
+    }
+}
